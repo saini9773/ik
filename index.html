@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Rangmela clothing store</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- design-v2 -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--red:#a3202f;--deep:#5e0f1c;--gold:#f0bb45;--ink:#2a1a1a;--soft:#6f5b58;--blush:#fdf3ee;--peach:#fbe4d8;--line:#e8d9d3}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:130px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,.logo,.lab{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.12}
+h2{font-size:clamp(27px,3.2vw,38px)}h1{font-size:clamp(25px,2.6vw,34px)}h3{font-size:16px}
+img,svg{display:block;max-width:100%}a{color:inherit;text-decoration:none}[hidden]{display:none!important}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0;min-height:44px;padding:8px 14px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;box-shadow:0 0 0 2px var(--deep)}
+.w{max-width:1360px;margin:auto;padding-inline:max(3vw,16px)}.sec{padding-block:clamp(34px,4.5vw,64px)}.tint{background:var(--blush)}
+.mid{text-align:center;margin-bottom:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--red);color:#fff;font-weight:600;border-radius:4px;min-height:50px;padding:10px 24px}.btn:hover{background:var(--deep)}
+.btn.alt{background:#fff;color:var(--red);box-shadow:inset 0 0 0 1.5px var(--red)}.btn.alt:hover{background:var(--blush)}
+.line{border:1px solid var(--line);border-radius:4px}
+input,select,textarea{border:1px solid #cdb8b1;border-radius:4px;min-height:46px;padding:9px 12px;font-size:16px;background:#fff;width:100%}
+#notice{background:var(--gold);text-align:center;padding:6px 16px;font-size:14px;font-weight:500}
+header{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 1px 0 var(--line),0 4px 14px #5e0f1c12}
+.bar{display:grid;grid-template-columns:1fr minmax(200px,460px) 1fr;align-items:center;gap:20px;padding-block:12px}
+.logo{font-size:34px;color:var(--red);letter-spacing:.02em}
+.srch{position:relative}.srch svg{position:absolute;left:14px;top:12px;width:21px}.srch input{border-radius:30px;padding-left:44px;background:var(--blush)}
+.ico{display:flex;justify-content:flex-end;gap:2px}.ico button,.ico a{display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 12px;font-size:15px}.ico svg{width:23px}.ico b{background:var(--red);color:#fff;border-radius:20px;min-width:21px;padding:0 6px;font-size:13px;text-align:center}
+nav>div{display:flex;justify-content:center;gap:2px}nav>div>*{flex:none}nav a,nav summary{display:block;padding:11px 13px;font-size:15px;font-weight:500;white-space:nowrap;cursor:pointer;list-style:none}nav a:hover,nav summary:hover,nav a[aria-current]{color:var(--red);box-shadow:inset 0 -3px var(--red)}
+nav summary::-webkit-details-marker{display:none}nav summary::after{content:"";display:inline-block;width:7px;height:7px;border:solid;border-width:0 1.5px 1.5px 0;rotate:45deg;margin:0 0 3px 8px}
+nav details{position:relative}nav details div{position:absolute;top:100%;left:0;background:#fff;min-width:220px;padding:8px 0;box-shadow:0 12px 30px #5e0f1c33;z-index:6}nav details a{padding:11px 20px}nav details a:hover{box-shadow:none;background:var(--blush)}
+nav .sale{background:var(--red);color:#fff}nav .sale:hover,nav .sale[aria-current]{background:var(--deep);color:#fff;box-shadow:none}
+.car{position:relative}.tr{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.tr::-webkit-scrollbar{display:none}.tr>*{flex:none;scroll-snap-align:start}
+.go{position:absolute;top:50%;translate:0 -50%;width:46px;height:46px;padding:0;border-radius:50%;background:#fff;color:var(--red);box-shadow:0 3px 14px #0003;display:grid;place-items:center;z-index:2}.go svg{width:20px}.go.p{left:12px}.go.n{right:12px}.go.p svg{rotate:180deg}
+#ban{background:var(--deep)}#ban .tr{align-items:center}#ban img{width:100%;height:auto}
+.dots{position:absolute;inset:auto 0 6px;display:flex;justify-content:center;pointer-events:none}.dots button{pointer-events:auto;min-height:32px;width:30px;padding:0;display:grid;place-items:center}.dots i{width:10px;height:10px;border-radius:50%;background:#fffb;border:1px solid #0005}.dots [aria-current=true] i{background:var(--gold)}
+#rail{width:100%;height:clamp(280px,38vw,470px)}.hero{background:var(--red);color:#fff;text-align:center}.hero h1{font-size:clamp(34px,5vw,52px);padding:clamp(28px,4vw,52px) 16px 20px}
+.ph{display:block;position:relative;overflow:hidden;background:var(--peach)}.ph img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s,opacity .3s}.ph svg{width:84%;height:90%;margin:auto;position:absolute;inset:0}
+a:hover>.ph img{transform:scale(1.04)}
+.occ{gap:16px}.occ>*{width:clamp(170px,19vw,250px)}.arch{border-radius:50% 50% 0 0/34% 34% 0 0;aspect-ratio:3/4}.occ .lab{display:block;text-align:center;font-size:21px;padding-top:12px}
+.lead{background:var(--deep);color:#fbe3b0;display:grid;place-content:center;text-align:center;aspect-ratio:3/4;padding:14px;position:relative}.lead::before{content:"";position:absolute;inset:12px;border:1.5px solid var(--gold);border-radius:50% 50% 0 0/30% 30% 0 0}.lead h2{font-size:clamp(25px,2.4vw,34px)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.tiles .ph{aspect-ratio:4/5;border-radius:14px}.tiles .ph::after{content:"";position:absolute;inset:50% 0 0;background:linear-gradient(#5e0f1c00,#3d0610e6)}.tiles .lab{position:absolute;inset:auto 8px 18px;text-align:center;color:#fff;font-size:clamp(18px,1.9vw,25px);z-index:1}
+.row{gap:18px}.row>*{width:clamp(165px,22.6vw,300px)}
+.card{position:relative}.card .ph{aspect-ratio:3/4}.card .ph img+img{position:absolute;inset:0;opacity:0}@media(hover:hover){.card a:hover .ph img+img{opacity:1}}
+.card .nm{display:block;margin-top:10px;line-height:1.35;min-height:2.7em}.pr{display:flex;flex-wrap:wrap;gap:3px 9px;align-items:center;font-weight:600}.pr s{font-weight:400;color:var(--soft)}.pr em{font-style:normal;font-size:14px;background:#fbe0e0;color:#8c1524;border-radius:20px;padding:1px 9px}
+.tag{position:absolute;left:0;top:12px;background:var(--red);color:#fff;font-size:14px;padding:3px 11px;z-index:1}
+.hrt{position:absolute;right:8px;top:8px;width:44px;padding:0;border-radius:50%;background:#fffffff0;color:var(--red);display:grid;place-items:center;z-index:1}.hrt svg{width:22px;fill:none;stroke:currentColor;stroke-width:1.8}.hrt[aria-pressed=true] svg{fill:currentColor}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin:0;padding:0;list-style:none;text-align:center}.steps b{display:block;font:400 23px/1.3 Marcellus,Georgia,serif;color:#fbe3b0;margin-bottom:5px}.dark{background:var(--deep);color:#fff}
+.crumb{font-size:14px;color:var(--soft);padding-block:16px}.crumb a:hover{color:var(--red);text-decoration:underline}
+.lh{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;margin-bottom:18px}.lh label{margin-left:auto;display:flex;align-items:center;gap:8px}.lh select{width:auto}
+.lay{display:grid;grid-template-columns:230px minmax(0,1fr);gap:34px;align-items:start;padding-bottom:60px}
+.lay aside{position:sticky;top:140px;max-height:calc(100vh - 150px);overflow:auto}.lay aside summary{display:flex;justify-content:space-between;padding:13px 2px;font-weight:600;cursor:pointer;list-style:none;border-top:1px solid var(--line)}.lay aside summary::-webkit-details-marker{display:none}.lay aside summary::after{content:"+";font-size:21px;line-height:1}.lay aside details[open]>summary::after{content:"−"}
+.lay aside label{display:flex;align-items:center;gap:10px;min-height:38px;font-size:15px}.lay aside input{width:18px;min-height:18px;height:18px;accent-color:var(--red);flex:none}.lay aside label span{margin-left:auto;color:var(--soft)}
+.fh{display:flex;justify-content:space-between;align-items:center;font-size:18px;font-weight:600}.fh button{font-size:15px;color:var(--red);text-decoration:underline}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 16px}#more{display:flex;margin:32px auto 0}#ftog{display:none}
+.pd{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:start;padding-bottom:50px}
+.gal{display:grid;grid-template-columns:78px minmax(0,1fr);gap:12px}.th{display:grid;gap:10px;align-content:start;max-height:720px;overflow:auto}.th button{padding:0;border:2px solid transparent}.th button[aria-current=true]{border-color:var(--red)}.th .ph{aspect-ratio:3/4}.gal .tr>*{width:100%}.gal .tr .ph{aspect-ratio:3/4}
+.info{display:grid;gap:18px}.info .pr{font-size:25px}.sz{display:flex;flex-wrap:wrap;gap:9px}.sz button{border:1px solid #a58d86;border-radius:4px;min-width:54px}.sz button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}.sz button:disabled{text-decoration:line-through;opacity:.45;cursor:not-allowed}
+.bt{display:flex;justify-content:space-between;align-items:center}.lk{color:var(--red);text-decoration:underline;padding:0}.acts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:9px 26px;margin:0;padding-top:18px;border-top:1px solid var(--line)}dt{color:var(--soft)}dd{margin:0}
+.err{color:#a30018;font-weight:600}.err:empty{display:none}.note{color:var(--soft);font-size:15px}
+footer .w{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:30px}footer a,footer button{display:block;padding:7px 0;min-height:0}footer a:hover,footer button:hover{text-decoration:underline}footer h3{color:#fbe3b0;margin-bottom:8px}footer .logo{color:#fff}
+dialog{border:0;padding:0;color:var(--ink);background:#fff;max-width:none;max-height:none}dialog::backdrop{background:#2d060cb0}#sg{width:min(520px,calc(100vw - 24px));padding:22px;border-radius:8px}
+table{width:100%;border-collapse:collapse;margin:14px 0}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+#cart{margin:0 0 0 auto;width:min(450px,100vw);height:100dvh}.cb{padding:18px;display:grid;gap:16px}.cb .row{display:flex;justify-content:space-between;align-items:center;gap:12px}.cb .row>*{width:auto}
+.it{display:grid;grid-template-columns:82px 1fr;gap:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}.pic{display:block;position:relative;aspect-ratio:3/4;background:var(--peach);overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover;object-position:top}
+.q{display:flex;align-items:center;gap:4px;flex-wrap:wrap}.q button{border:1px solid var(--line);border-radius:4px}.q span{min-width:28px;text-align:center}.q .rm{border:0;text-decoration:underline;margin-left:auto}
+form{display:grid;gap:12px}form label{display:grid;gap:4px;font-weight:600}.pay{border:0;padding:0;margin:0}.pay legend{font-weight:600;padding:0}.pay label{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:400}.pay input{width:20px;min-height:20px;accent-color:var(--red)}
+pre{white-space:pre-wrap;font:inherit;background:var(--blush);padding:14px;margin:0;overflow-wrap:anywhere}
+#toast{position:fixed;left:50%;bottom:22px;translate:-50% 0;background:var(--deep);color:#fff;padding:12px 22px;border-radius:4px;z-index:9}
+@media(max-width:1180px){nav>div{justify-content:start;overflow-x:auto;scrollbar-width:none}nav details{position:static}nav details div{left:16px}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:860px){html{scroll-padding-top:150px}.bar{grid-template-columns:1fr auto;gap:8px 12px;padding-block:8px}.srch{grid-column:1/-1;order:3}.logo{font-size:28px}.ico span{display:none}.lay,.pd{grid-template-columns:minmax(0,1fr);gap:18px}.lay aside{position:static;max-height:none}.lay aside:not(.on){display:none}#ftog{display:block}.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.go:not(#ban .go){display:none}.gal{grid-template-columns:minmax(0,1fr)}.th{display:none}footer .w{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}.steps{grid-template-columns:minmax(0,1fr)}#ban .go{display:none}.lh label{margin-left:0}.card .nm{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<p id="notice"></p>
+<header><div class="w bar"><a class="logo" href="#" data-store>Rangmela</a>
+<div class="srch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="search" type="search" placeholder="Search kurta, lehenga, silk" aria-label="Search products"></div>
+<div class="ico"><a href="#wishlist" aria-label="Wishlist"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 20.5C-4 11 5 .5 12 7c7-6.5 16 4 0 13.5Z"/></svg><span>Wishlist</span><b id="wcount">0</b></a><button id="openCart" aria-label="Bag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M5 8h14l1 13H4L5 8ZM8.5 10V7a3.5 3.5 0 0 1 7 0v3"/></svg><span>Bag</span><b id="count">0</b></button></div></div>
+<nav aria-label="Categories"><div class="w" id="nav"></div></nav></header>
+<main>
+<div id="home"><section id="ban"></section>
+<section class="sec"><div class="w car"><div class="tr occ" id="occ"></div></div></section>
+<section class="sec tint"><div class="w"><h2 class="mid">Shop by category</h2><div class="tiles" id="cats"></div></div></section>
+<section class="sec" id="recsec"><div class="w"><h2 class="mid">Recommended for you</h2><div class="car"><div class="tr row" id="rec"></div></div></div></section>
+<section class="sec tint" id="colsec"><div class="w"><h2 class="mid">Explore collection</h2><div class="car"><div class="tr occ" id="col"></div></div></div></section>
+<section class="sec" id="lovsec"><div class="w"><h2 class="mid">Most loved</h2><div class="car"><div class="tr row" id="lov"></div></div></div></section>
+<section class="sec dark"><div class="w"><ol class="steps"><li><b>Pick your size</b>Choose a size and add the item to your bag.</li><li><b>Fill in your address</b>Enter your name, mobile number and address.</li><li><b>Confirm on WhatsApp</b>Send us the order. We confirm stock and delivery.</li></ol></div></section></div>
+<div id="list" class="w" hidden><p class="crumb" id="lcr"></p><div class="lh"><h1 id="lt"></h1><span id="total" role="status"></span><label>Sort by <select id="sort"><option value="">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="off">Biggest discount</option></select></label><button class="line" id="ftog" aria-expanded="false">Filters</button></div>
+<div class="lay"><aside id="filt" aria-label="Filters"></aside><div><div class="grid" id="grid"></div><p id="none" hidden></p><button class="btn alt" id="more">Show more</button></div></div></div>
+<div id="prod" class="w" hidden></div>
+</main>
+<footer class="dark sec"><div class="w"><div><a class="logo" href="#" data-store>Rangmela</a><p>Indian wear for every occasion.</p></div><div><h3>Categories</h3><div id="fc"></div></div><div><h3>Occasions</h3><div id="fo"></div></div><div><h3>Help</h3><button data-guide>Size guide</button><a href="#wishlist">Wishlist</a><p>Shop address and phone number will appear here.</p></div></div></footer>
+<dialog id="sg" aria-label="Size guide"><h2>Size guide</h2><table><thead><tr><th>Size</th><th>Chest</th><th>Waist</th></tr></thead><tbody><tr><td>S</td><td>36</td><td>30</td></tr><tr><td>M</td><td>38</td><td>32</td></tr><tr><td>L</td><td>40</td><td>34</td></tr><tr><td>XL</td><td>42</td><td>36</td></tr><tr><td>XXL</td><td>44</td><td>38</td></tr></tbody></table><p class="note">Sample body measurements in inches.</p><button class="line" id="sgx">Close</button></dialog>
+<dialog id="cart" aria-label="Your bag"><div class="cb"><div class="row"><h2 id="ct">Your bag</h2><button class="line" id="closeCart">Close</button></div>
+<div id="items" style="display:grid;gap:14px"></div><div id="sum"></div>
+<button class="btn" id="toForm">Enter delivery details</button>
+<form id="form" novalidate hidden>
+<label>Full name<input id="fname" autocomplete="name"></label>
+<label>Mobile number<input id="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="10 digits"></label>
+<label>Address<textarea id="addr" rows="3" autocomplete="street-address"></textarea></label>
+<label>City<input id="city" autocomplete="address-level2"></label>
+<label>PIN code<input id="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code"></label>
+<fieldset class="pay"><legend>Payment</legend><label><input type="radio" name="pay" id="cod" value="Cash on delivery" checked>Cash on delivery</label><label><input type="radio" name="pay" id="upi" value="UPI (check that the money has arrived)">Pay now with UPI</label></fieldset>
+<p class="err" id="ferr" role="alert"></p><button class="btn">Review order</button><button type="button" id="back1" class="line">Back to bag</button></form>
+<div id="done" hidden style="display:grid;gap:12px"><p id="dmsg"></p><pre id="otext"></pre><a class="btn" id="wa" target="_blank" rel="noopener">Send on WhatsApp</a><button class="line" id="copy">Copy order</button><button class="line" id="back2">Edit details</button><button class="line" id="clear">Empty bag and start again</button></div>
+</div></dialog>
+<div id="toast" role="status" hidden></div>
+<script src="products.js"></script>
+<script src="catalog.js"></script>
+<script src="rates.js"></script>
+<script src="art.js"></script>
+<script>
+{
+const $ = id => document.getElementById(id), rs = n => "₹" + n.toLocaleString("en-IN");
+const read = k => { try { return JSON.parse(localStorage.getItem(k)) || []; } catch { return []; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, "-"), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+const ARROW = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M8 4l8 8-8 8"/></svg>`;
+
+// ---------- Products taiyar karna ----------
+const COLORS = ["Red","Pink","Orange","Yellow","Mustard","Gold","Green","Teal","Blue","Navy","Indigo","Purple","White","Black","Grey","Beige","Brown","Maroon"];
+const FABRICS = ["Cotton","Silk","Rayon","Georgette","Chiffon","Viscose","Linen","Wool","Velvet","Acrylic","Shantoon","Liva"];
+const word = (l, s) => l.find(w => new RegExp("\\b" + w + "\\b", "i").test(s)) || "";
+const RT = typeof RATES === "undefined" ? {} : RATES, REAL = CATALOG.length > 0;
+const PRODUCTS = (REAL ? CATALOG : SAMPLE.map((s, i) => ({ id: "s" + i, name: s[0], cat: s[1], tags: s[2], price: s[3], mrp: s[4], fabric: s[5], art: s[6], color: s[7], trim: s[8], print: s[9] })))
+  .map(p => { const c = CATS.find(c => c.name === p.cat) || {}, r = RT[p.id]; return { ...p, tags: p.tags || [], out: p.out || [], price: r ? r[0] : p.price || c.price || 0, mrp: r ? r[1] : p.mrp, sizes: ["32/S", "34/M", "36/L", "38/XL", "40/2XL", "42/3XL", "44/4XL", "46/5XL"], fabric: p.fabric || word(FABRICS, p.name), shade: p.shade || word(COLORS, p.name) }; });
+const inCat = (p, c) => p.cat === c || p.tags.includes(c), of = c => PRODUCTS.filter(p => inCat(p, c));
+const img = (u, a) => `<img src="${esc(u)}" alt="${esc(a)}" loading="lazy">`, pic = p => p.imgs ? img(p.imgs[0], p.name) : art(p);
+const off = p => p.price && p.mrp > p.price ? Math.round(100 - p.price / p.mrp * 100) : 0;
+const price = p => `<span class="pr">${p.price ? rs(p.price) : "Price on request"}${off(p) ? `<s>${rs(p.mrp)}</s><em>${off(p)}% off</em>` : ""}</span>`;
+let wish = read("store-wish-v1").filter(id => PRODUCTS.some(p => p.id === id));
+const card = p => `<div class="card"><a href="#p-${esc(p.id)}"><span class="ph">${pic(p)}${p.imgs && p.imgs[1] ? img(p.imgs[1], "") : ""}${off(p) ? '<span class="tag">Sale</span>' : ""}</span><span class="nm">${esc(p.name)}</span>${price(p)}</a><button class="hrt" data-w="${esc(p.id)}" aria-pressed="${wish.includes(p.id)}" aria-label="Save ${esc(p.name)} to wishlist"><svg viewBox="0 0 24 24"><path d="M12 20.5C-4 11 5 .5 12 7c7-6.5 16 4 0 13.5Z"/></svg></button></div>`;
+
+// ---------- Menu aur homepage ----------
+document.querySelectorAll("[data-store]").forEach(e => e.textContent = STORE.name); document.title = STORE.name;
+$("notice").textContent = STORE.notice; $("notice").hidden = !STORE.notice;
+const by = g => CATS.filter(c => c.group === g && of(c.name).length), link = c => `<a href="#c-${slug(c.name)}">${esc(c.name)}</a>`;
+// har box ke liye alag photo, taaki ek hi photo baar-baar na dikhe
+const used = new Set(), cover = c => { const l = of(c.name), p = l.find(p => !used.has(p.id)) || l[0]; used.add(p.id); return pic(p); };
+const arch = c => `<a href="#c-${slug(c.name)}"><span class="ph arch">${cover(c)}</span><span class="lab">${esc(c.name)}</span></a>`;
+const drop = (t, g) => by(g).length ? `<details name="menu"><summary>${t}</summary><div>${by(g).map(link).join("")}</div></details>` : "";
+$("nav").innerHTML = by("cat").map(link).join("") + drop("Occasions", "occasion") + drop("Collections", "more") + (PRODUCTS.some(off) ? '<a class="sale" href="#offers">Sale</a>' : "");
+$("fc").innerHTML = by("cat").map(link).join(""); $("fo").innerHTML = by("occasion").map(link).join("");
+$("occ").innerHTML = '<div class="lead"><h2>Shop by occasion</h2></div>' + by("occasion").map(arch).join(""); $("occ").closest("section").hidden = !by("occasion").length;
+$("cats").innerHTML = by("cat").map(c => `<a href="#c-${slug(c.name)}"><span class="ph">${cover(c)}<span class="lab">${esc(c.name)}</span></span></a>`).join("");
+$("col").innerHTML = by("more").map(arch).join(""); $("colsec").hidden = !by("more").length;
+for (const [id, sec, name] of [["rec", "recsec", "Recommended"], ["lov", "lovsec", "Most loved"]]) { const l = of(name).slice(0, 14); $(id).innerHTML = l.map(card).join(""); $(sec).hidden = !l.length; }
+if (HERO.length) $("ban").innerHTML = `<h1 hidden>${esc(STORE.name)}</h1><div class="car"><div class="tr" tabindex="0" aria-label="Banners">${HERO.map((u, i) => `<a href="#all" style="width:100%"><img src="${esc(u)}" alt="Banner ${i + 1}"></a>`).join("")}</div>${HERO.length > 1 ? `<div class="dots">${HERO.map((u, i) => `<button data-b="${i}" aria-label="Banner ${i + 1}"><i></i></button>`).join("")}</div>` : ""}</div>`;
+else { $("ban").className = "hero"; $("ban").innerHTML = '<h1>Clothes for every day and every festival</h1><svg id="rail" viewBox="0 0 1200 400" preserveAspectRatio="xMidYMin slice" role="img" aria-label="Clothes on a rail"></svg>';
+  $("rail").innerHTML = '<path d="M0 27H1200" stroke="#f0bb45" stroke-width="8"/>' + CATS.filter(c => c.art).slice(0, 8).map((c, i) => { const x = 8 + i * 146; return `<path d="M${x + 85} 58V42Q${x + 85} 20 ${x + 97} 22M${x + 44} 84L${x + 85} 58 ${x + 126} 84" fill="none" stroke="#fff" stroke-width="5"/>` + art({ art: c.art[0], color: c.art[1], trim: c.art[2], print: c.art[3] }, `x="${x - 40}" y="50" width="250" height="300"`); }).join(""); }
+
+// ---------- Aage-peeche wale slider ----------
+function arrows(root) { root.querySelectorAll(".car").forEach(c => { if (c.querySelector(".go") || c.querySelector(".tr").children.length < 2) return; c.insertAdjacentHTML("beforeend", `<button class="go p" aria-label="Previous">${ARROW}</button><button class="go n" aria-label="Next">${ARROW}</button>`); }); }
+arrows(document);
+const fit = () => document.querySelectorAll(".car").forEach(c => { const t = c.querySelector(".tr"), no = t.clientWidth > 0 && t.scrollWidth <= t.clientWidth + 4; c.querySelectorAll(".go").forEach(g => g.hidden = no); });
+addEventListener("resize", fit);
+const slide = (t, d) => { const end = t.scrollLeft + t.clientWidth >= t.scrollWidth - 4, start = t.scrollLeft < 4; t.scrollTo({ left: d > 0 && end ? 0 : d < 0 && start ? t.scrollWidth : t.scrollLeft + d * t.clientWidth * (t.classList.contains("row") || t.classList.contains("occ") ? .8 : 1), behavior: calm ? "auto" : "smooth" }); };
+const bt = HERO.length > 1 && $("ban").querySelector(".tr");
+if (bt) {
+  const mark = () => $("ban").querySelectorAll("[data-b]").forEach((b, i) => b.setAttribute("aria-current", i === Math.round(bt.scrollLeft / bt.clientWidth))); bt.onscroll = mark; mark();
+  $("ban").querySelector(".dots").onclick = e => { const b = e.target.closest("[data-b]"); if (b) bt.scrollTo({ left: b.dataset.b * bt.clientWidth, behavior: calm ? "auto" : "smooth" }); };
+  let run = !calm; for (const ev of ["pointerdown", "pointerenter", "focusin"]) $("ban").addEventListener(ev, () => run = false); $("ban").addEventListener("pointerleave", () => run = !calm);
+  setInterval(() => { if (run && !document.hidden && !$("home").hidden) slide(bt, 1); }, 5000);
+}
+
+// ---------- Category page ----------
+const PAGE = 24, KIND = { size: "Size", price: "Price", shade: "Colour", fabric: "Fabric", disc: "Discount", cat: "Category" };
+const PR = [["Under ₹1,000", 0, 999], ["₹1,000 to ₹1,999", 1000, 1999], ["₹2,000 to ₹3,999", 2000, 3999], ["₹4,000 and above", 4000, 1e9]], DS = [10, 20, 30, 40, 50];
+const vals = { size: p => p.sizes.filter(s => !p.out.includes(s)), price: p => p.price ? PR.filter(r => p.price >= r[1] && p.price <= r[2]).map(r => r[0]) : [], shade: p => p.shade ? [p.shade] : [], fabric: p => p.fabric ? [p.fabric] : [], disc: p => DS.filter(d => off(p) >= d).map(d => d + "% and above"), cat: p => [p.cat] };
+let st = { f: {}, shown: PAGE, sort: "", y: 0 }, base = [], here = null, forward = true; const kept = {};
+function drawFilters() {
+  $("filt").innerHTML = '<div class="fh"><span>Filters</span><button id="clr">Clear all</button></div>' + Object.keys(KIND).map(k => {
+    const m = new Map(); base.forEach(p => vals[k](p).forEach(v => m.set(v, (m.get(v) || 0) + 1)));
+    const order = k === "price" ? PR.map(r => r[0]) : k === "disc" ? DS.map(d => d + "% and above") : [...m.keys()], o = order.filter(v => m.has(v)); if (!o.length || k === "cat" && o.length < 2) return "";
+    return `<details ${k === "size" || k === "price" || st.f[k] ? "open" : ""}><summary>${KIND[k]}</summary>${o.map(v => `<label><input type="checkbox" data-k="${k}" value="${esc(v)}" ${st.f[k]?.includes(v) ? "checked" : ""}>${esc(v)}<span>${m.get(v)}</span></label>`).join("")}</details>`; }).join("");
+}
+function drawGrid() {
+  const words = here === "all" ? $("search").value.toLowerCase().split(/\s+/).filter(Boolean) : [];
+  const l = base.filter(p => Object.entries(st.f).every(([k, a]) => vals[k](p).some(v => a.includes(v))) && words.every(w => `${p.name} ${p.cat} ${p.tags.join(" ")} ${p.fabric}`.toLowerCase().includes(w))), s = st.sort;
+  if (s) l.sort((a, b) => s === "off" ? off(b) - off(a) : s === "low" ? (a.price || 1e9) - (b.price || 1e9) : b.price - a.price);
+  $("grid").innerHTML = l.slice(0, st.shown).map(card).join(""); $("total").textContent = `${l.length} product${l.length === 1 ? "" : "s"}`;
+  $("none").hidden = l.length > 0; $("none").textContent = here === "wishlist" && !wish.length ? "Nothing saved yet. Tap the heart on a product to keep it here." : "No products match. Clear a filter or try another word."; $("more").hidden = l.length <= st.shown;
+}
+$("filt").onchange = e => { const k = e.target.dataset.k, a = [...$("filt").querySelectorAll(`[data-k="${k}"]:checked`)].map(i => i.value); if (a.length) st.f[k] = a; else delete st.f[k]; st.shown = PAGE; drawGrid(); };
+$("filt").onclick = e => { if (e.target.id === "clr") { st.f = {}; st.shown = PAGE; if (here === "all") $("search").value = ""; drawFilters(); drawGrid(); } };
+$("ftog").onclick = () => $("ftog").setAttribute("aria-expanded", $("filt").classList.toggle("on"));
+$("sort").onchange = () => { st.sort = $("sort").value; st.shown = PAGE; drawGrid(); }; $("more").onclick = () => { st.shown += PAGE; drawGrid(); };
+$("search").oninput = () => { if (here !== "all") { forward = true; location.hash = "all"; } else { st.shown = PAGE; drawGrid(); } };
+
+// ---------- Kaunsa page dikhana hai ----------
+function route() {
+  let h = location.hash.slice(1); try { h = decodeURIComponent(h); } catch {}
+  st = !forward && kept[h] || { f: {}, shown: PAGE, sort: "", y: 0 }; kept[h] = st; forward = false; here = h;
+  const c = h.startsWith("c-") && CATS.find(c => "c-" + slug(c.name) === h && of(c.name).length), p = h.startsWith("p-") && PRODUCTS.find(p => "p-" + p.id === h), special = { all: "All products", offers: "Sale", wishlist: "Your wishlist" }[h];
+  $("home").hidden = !!(c || p || special); $("list").hidden = !(c || special); $("prod").hidden = !p;
+  if (c || special) {
+    const t = c ? c.name : special; base = c ? of(c.name) : h === "offers" ? PRODUCTS.filter(off) : h === "wishlist" ? PRODUCTS.filter(p => wish.includes(p.id)) : PRODUCTS;
+    $("lt").textContent = t; $("lcr").innerHTML = `<a href="#">Home</a> / ${esc(t)}`; $("sort").value = st.sort; drawFilters(); drawGrid();
+  }
+  if (h !== "all") $("search").value = "";
+  if (p) drawP(p);
+  document.querySelectorAll("nav a").forEach(a => a.getAttribute("href") === "#" + h ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")); document.querySelectorAll("nav details").forEach(d => d.open = false);
+  fit(); scrollTo(0, st.y);
+}
+history.scrollRestoration = "manual"; addEventListener("hashchange", route); addEventListener("scroll", () => { if (location.hash.slice(1) === (here || "")) st.y = scrollY; }, { passive: true });
+
+// ---------- Product page ----------
+let cur, size;
+function drawP(p) {
+  cur = p; const free = p.sizes.filter(s => !p.out.includes(s)), can = p.price && free.length, a = p.imgs || [0]; size = p.sizes.length === 1 && free[0] || "";
+  const like = PRODUCTS.filter(q => q.id !== p.id && q.cat === p.cat).slice(0, 12), show = u => `<span class="ph">${u ? img(u, p.name) : art(p)}</span>`, c = CATS.find(c => c.name === p.cat);
+  $("prod").innerHTML = `<p class="crumb"><a href="#">Home</a> / ${c ? link(c).replace(/^<a/, "<a") : esc(p.cat)} / ${esc(p.name)}</p><div class="pd"><div class="gal"><div class="th">${a.length > 1 ? a.map((u, i) => `<button data-t="${i}" aria-label="Photo ${i + 1}" aria-current="${!i}">${show(u)}</button>`).join("") : ""}</div><div class="car"><div class="tr" tabindex="0" aria-label="Product photos">${a.map(show).join("")}</div></div></div>
+  <div class="info"><h1>${esc(p.name)}</h1>${price(p)}<div class="bt"><h3>Select size</h3><button class="lk" data-guide>Size guide</button></div><div class="sz">${p.sizes.map(s => `<button data-s="${esc(s)}" aria-pressed="${s === size}" ${p.out.includes(s) ? 'disabled title="Out of stock"' : ""}>${esc(s)}</button>`).join("")}</div><p class="err" id="serr" role="alert"></p>
+  ${can ? '<div class="acts"><button class="btn alt" data-add>Add to bag</button><button class="btn" data-add data-buy>Buy now</button></div>' : `<p>${p.price ? "Out of stock." : "Contact the shop for the price of this item."}</p>`}<p class="note">Free delivery above ${rs(STORE.freeAbove)}.</p><dl>${[["Fabric", p.fabric], ["Colour", p.shade], ["Category", p.cat]].filter(r => r[1]).map(r => `<dt>${r[0]}</dt><dd>${esc(r[1])}</dd>`).join("")}</dl></div></div>${like.length ? `<h2 class="mid">You may also like</h2><div class="car" style="padding-bottom:60px"><div class="tr row">${like.map(card).join("")}</div></div>` : ""}`;
+  arrows($("prod")); const t = $("prod").querySelector(".gal .tr"); t.onscroll = () => $("prod").querySelectorAll("[data-t]").forEach((b, i) => b.setAttribute("aria-current", i === Math.round(t.scrollLeft / t.clientWidth)));
+}
+$("prod").onclick = e => {
+  const t = e.target.closest("[data-t]"), s = e.target.closest("[data-s]"), a = e.target.closest("[data-add]");
+  if (t) { const g = $("prod").querySelector(".gal .tr"); g.scrollTo({ left: t.dataset.t * g.clientWidth, behavior: calm ? "auto" : "smooth" }); }
+  if (s) { size = s.dataset.s; $("serr").textContent = ""; $("prod").querySelectorAll("[data-s]").forEach(b => b.setAttribute("aria-pressed", b === s)); }
+  if (a) {
+    if (!size) { $("serr").textContent = "Please select a size first."; return; }
+    const it = cart.find(i => i.id === cur.id && i.size === size);
+    if (!it) cart.push({ id: cur.id, size, qty: 1 }); else if (!("buy" in a.dataset)) it.qty = Math.min(10, it.qty + 1);
+    if ("buy" in a.dataset) $("upi").checked = true; drawCart(); showCart("buy" in a.dataset ? "form" : "cart");
+  }
+};
+const drawWish = () => { $("wcount").textContent = wish.length; document.querySelectorAll("[data-w]").forEach(b => b.setAttribute("aria-pressed", wish.includes(b.dataset.w))); };
+document.addEventListener("click", e => {
+  const w = e.target.closest("[data-w]"), g = e.target.closest(".go"), l = e.target.closest('a[href^="#"]');
+  if (l) { forward = true; if (l.getAttribute("href").slice(1) === location.hash.slice(1)) { e.preventDefault(); route(); } }
+  if (!e.target.closest("nav details")) document.querySelectorAll("nav details").forEach(d => d.open = false);
+  if (g) slide(g.parentElement.querySelector(".tr"), g.classList.contains("n") ? 1 : -1);
+  if (e.target.closest("[data-guide]")) $("sg").showModal();
+  if (w) { const id = w.dataset.w; wish = wish.includes(id) ? wish.filter(x => x !== id) : [...wish, id]; save("store-wish-v1", wish); drawWish(); if (here === "wishlist") { base = PRODUCTS.filter(p => wish.includes(p.id)); drawGrid(); } }
+});
+$("sgx").onclick = () => $("sg").close();
+
+// ---------- Cart ----------
+const KEY = "store-cart-v2";
+let cart = [];
+try { cart = (JSON.parse(localStorage.getItem(KEY)) || []).filter(i => PRODUCTS.some(p => p.id === i.id && p.sizes.includes(i.size) && !p.out.includes(i.size) && p.price) && i.qty > 0); } catch {}
+const P = i => PRODUCTS.find(p => p.id === i.id);
+function totals() { const sub = cart.reduce((n, i) => n + P(i).price * i.qty, 0), del = !sub || sub >= STORE.freeAbove ? 0 : STORE.delivery; return { sub, del, all: sub + del }; }
+function drawCart() {
+  try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch {}
+  $("count").textContent = cart.reduce((n, i) => n + i.qty, 0);
+  $("items").innerHTML = cart.length ? cart.map((i, n) => `<div class="it"><div class="pic">${pic(P(i))}</div><div><b>${esc(P(i).name)}</b><div class="row"><span>Size ${esc(i.size)}</span><b>${rs(P(i).price * i.qty)}</b></div><div class="q"><button data-n="${n}" data-d="-1" aria-label="One less">−</button><span>${i.qty}</span><button data-n="${n}" data-d="1" aria-label="One more" ${i.qty >= 10 ? "disabled" : ""}>+</button><button class="rm" data-n="${n}" data-d="-99">Remove</button></div></div></div>`).join("") : "<p>Your bag is empty. Add something you like.</p>";
+  const t = totals();
+  $("sum").innerHTML = cart.length ? `<div class="row"><span>Items</span><span>${rs(t.sub)}</span></div><div class="row"><span>Delivery</span><span>${t.del ? rs(t.del) : "Free"}</span></div><div class="row pr"><span>Total</span><span>${rs(t.all)}</span></div>${t.del ? `<p class="note">Add ${rs(STORE.freeAbove - t.sub)} more for free delivery.</p>` : ""}` : "";
+  $("toForm").hidden = !cart.length;
+}
+function step(s) {
+  $("ct").textContent = { cart: "Your bag", form: "Delivery details", done: "Review order" }[s];
+  $("items").hidden = s !== "cart"; $("sum").hidden = s === "done"; $("toForm").hidden = s !== "cart" || !cart.length;
+  $("form").hidden = s !== "form"; $("done").hidden = s !== "done"; $("cart").scrollTop = 0;
+}
+$("items").onclick = e => { const b = e.target.closest("[data-n]"); if (!b) return; const i = cart[b.dataset.n]; i.qty += +b.dataset.d; if (i.qty < 1) cart.splice(b.dataset.n, 1); drawCart(); };
+const showCart = s => { step(s); $("cart").showModal(); };
+$("openCart").onclick = () => showCart("cart");
+$("closeCart").onclick = () => $("cart").close();
+$("cart").onclick = e => { if (e.target === $("cart")) $("cart").close(); };
+$("toForm").onclick = () => step("form"); $("back1").onclick = () => step("cart"); $("back2").onclick = () => step("form");
+
+// ---------- Order ----------
+$("form").onsubmit = e => {
+  e.preventDefault();
+  const v = id => $(id).value.trim(), mob = v("mobile").replace(/[\s-]/g, "").replace(/^\+91/, "");
+  const bad = [["fname", v("fname"), "Please enter your name."], ["mobile", /^[6-9]\d{9}$/.test(mob), "Enter a 10-digit Indian mobile number."], ["addr", v("addr"), "Please enter your address."], ["city", v("city"), "Please enter your city."], ["pin", /^[1-9]\d{5}$/.test(v("pin")), "Enter a 6-digit PIN code."]].find(x => !x[1]);
+  $("ferr").textContent = bad ? bad[2] : ""; if (bad) return $(bad[0]).focus();
+  const t = totals(), text = [`New order: ${STORE.name}`, "", ...cart.map(i => `${i.qty} x ${P(i).name}, size ${i.size}: ${rs(P(i).price * i.qty)}`), "", `Delivery: ${t.del ? rs(t.del) : "Free"}`, `Total: ${rs(t.all)}`, `Payment: ${$("upi").checked ? $("upi").value : $("cod").value}`, "", v("fname"), mob, v("addr"), `${v("city")} ${v("pin")}`].join("\n");
+  $("otext").textContent = text;
+  $("wa").hidden = !STORE.whatsapp; $("wa").href = `https://wa.me/${STORE.whatsapp}?text=${encodeURIComponent(text)}`;
+  $("dmsg").textContent = STORE.whatsapp ? "Your order is not placed yet. Send it to us on WhatsApp to confirm." : "Preview only: no order has been placed. The WhatsApp button appears here once the shop's number is added.";
+  step("done"); if ($("upi").checked) { const UPI_ID = "9897969594@ybl"; $("dmsg").textContent = `Pay ${rs(t.all)} to ${UPI_ID} in your UPI app. ` + (STORE.whatsapp ? "Then send us your order on WhatsApp." : "Preview only: the shop will not receive this order until its WhatsApp number is added."); if (/Android|iPhone|iPad/i.test(navigator.userAgent)) location.href = `upi://pay?pa=${encodeURIComponent(UPI_ID)}&pn=${encodeURIComponent(STORE.name)}&am=${t.all.toFixed(2)}&cu=INR`; }
+};
+$("copy").onclick = async () => { try { await navigator.clipboard.writeText($("otext").textContent); toast("Order copied"); } catch { toast("Could not copy. Select the text instead."); } };
+$("clear").onclick = () => { cart = []; $("form").reset(); drawCart(); step("cart"); };
+
+let timer;
+function toast(m) { $("toast").textContent = m; $("toast").hidden = false; clearTimeout(timer); timer = setTimeout(() => $("toast").hidden = true, 2500); }
+drawWish(); drawCart(); route();
+}
+</script>
+</body></html>
